@@ -1,1 +1,1 @@
-Check View > Show Versioning Labels to show the current branch name.
+Check "View > Show Versioning Labels" to show the current branch name.
