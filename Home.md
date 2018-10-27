@@ -3,6 +3,8 @@ Here we write information which could be useful for other team members.
 
 Feel free to add new pages with any info.
 
+**Our project is written in English, Java, HTML and sighs.**
+
 # Naming branches
 We have two main branches: _master_ en _develop_.  
 On _develop_ we merge working branches. One review is needed for the pull request. On _master_ we merge when we bring out a release. A release has to be sufficiently tested and needs four reviews.
