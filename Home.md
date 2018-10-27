@@ -1,17 +1,17 @@
-Welkom bij de SosIT18 wiki!  
-Hier schrijven we informatie welke handig kunnen zijn voor alle teamleden maar niet in code thuishoren.
+Welcome to the SosIT18 wiki!  
+Here we write information which could be useful for other team members.
 
-Maak gerust nieuwe pagina's aan als je veel informatie hebt.
+Feel free to add new pages with any info.
 
-# Naamgeving branches
-We hebben twee grote branches, _master_ en _develop_.  
-Op _develop_ mergen we onze werkende branches. Hier is één review voor nodig op de pull request. Op _master_ mergen we als we een release uitbrengen. Een release moet voldoende getest zijn en heeft vier reviews nodig.
+# Naming branches
+We have two main branches: _master_ en _develop_.  
+On _develop_ we merge working branches. One review is needed for the pull request. On _master_ we merge when we bring out a release. A release has to be sufficiently tested and needs four reviews.
 
-Nieuwe branches beginnen met de categorie. Dit zijn nu: 
-* `feature/` voor het werken aan nieuwe features.
-* `test/` voor het testen van code zonder dat gemerged moet worden met develop.
-* `hotfix/` voor het maken van een kleine patch op de master of develop branch.
+New branches start with a category. These are now: 
+* `feature/` for working on new features.
+* `test/` for testing of code which doesn't need to be merged with develop.
+* `hotfix/` for making a small patch on the master or develop branch.
 
-Na de categorie komt het nummer van de overeenkomende kaart in Trello gevolgd door een underscore.  
-Hierna komt een titel van de branch in UpperCamelCase. Dit benoemt de feature die je gaat schrijven.  
-Bijvoorbeeld: `feature/32_NavbarJavaKlasse`
+After the category comes the number of the corresponding Trello card followed by an underscore.  
+Subsequently comes the title of the branch in UpperCamelCase. This names the feature you're about to write.  
+Example: `feature/32_NavbarJavaKlasse`
