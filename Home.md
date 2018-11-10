@@ -14,6 +14,6 @@ New branches start with a category. These are now:
 * `test/` for testing of code which doesn't need to be merged with develop.
 * `hotfix/` for making a small patch on the master or develop branch.
 
-After the category comes the number of the corresponding Trello card followed by an underscore.  
+After the category comes the number sign, the number of the corresponding Trello card and an underscore.  
 Subsequently comes the title of the branch in UpperCamelCase. This names the feature you're about to write.  
-Example: `feature/32_NavbarJavaKlasse`
+Example: `feature/#32_NavbarJavaKlasse`
