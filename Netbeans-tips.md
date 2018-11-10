@@ -1,5 +1,7 @@
 Check _View > Show Versioning Labels_ to show the current branch name.
 
+Close the database connection when you're done.
+
 ## Short-cuts
 * Shift+Alt+F
    * Format current file
