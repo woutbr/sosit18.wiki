@@ -1,7 +1,8 @@
 Check _View > Show Versioning Labels_ to show the current branch name.
 
 ## Short-cuts
-* Shift+Alt+F   Format current file
+* Shift+Alt+F
+   * Format current file
 * Alt+Insert    Generate code at cursor
 * F6            Run Project
 * Ctrl+F5       Debug Project
