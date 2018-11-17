@@ -15,10 +15,10 @@ The `<h:commandButton>` generates a HTML `<input type="submit">` button which su
     `<h:commandButton id="button" value="POST button" action="otherpage" />`  
 `</h:form>`  
 will generate  
-`<form id="form" name="form" method="post" action="/contextpath/currentpage.xhtml" enctype="application/x-www-form-urlencoded">'  
-`input type="hidden" name="form" value="form" />`  
-`input type="submit" name="form:button" value="POST button" />`  
-`input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="...." autocomplete="off" />`  
-`/form>`
+`<form id="form" name="form" method="post" action="/contextpath/currentpage.xhtml" enctype="application/x-www-form-urlencoded">`  
+`<input type="hidden" name="form" value="form" />`  
+`<input type="submit" name="form:button" value="POST button" />`  
+`<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="...." autocomplete="off" />`  
+`</form>`
 
 Note that it thus submits to the current page (the form action URL will show up in the browser address bar). It will afterwards forward to the target page, without any change in the URL in the browser address bar. You could add `?faces-redirect=true` parameter to the outcome value to trigger a redirect after POST (as per the [Post-Redirect-Get pattern](http://en.wikipedia.org/wiki/Post/Redirect/Get)) so that the target URL becomes bookmarkable.
