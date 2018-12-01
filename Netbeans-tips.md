@@ -29,3 +29,10 @@ In the toolbar you can add icons for common git actions.
    * Show only editor
 * Alt+Shift+Enter
    * Fullscreen
+
+## SQL queries loggen
+Verander in persistence.xml de lijn '<properties/>' naar 
+'<properties>
+<property name="eclipselink.logging.level.sql" value="FINE"/>
+<property name="eclipselink.logging.parameters" value="true"/>
+</properties>'
