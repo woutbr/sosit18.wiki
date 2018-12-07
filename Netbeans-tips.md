@@ -2,7 +2,7 @@ Check _View > Show Versioning Labels_ to show the current branch name.
 
 Close the database connection when you're done.
 
-In the toolbar you can add icons for common git actions.
+In the toolbar you can add icons for common git actions like fetch, pull and push.
 
 ## Short-cuts
 * Shift+Alt+F
@@ -30,8 +30,8 @@ In the toolbar you can add icons for common git actions.
 * Alt+Shift+Enter
    * Fullscreen
 
-## SQL queries loggen
-Verander in persistence.xml de lijn `<properties/>` naar  
+## SQL queries logging to Output
+Change in persistence.xm the line `<properties/>` to  
 `<properties>`  
 `<property name="eclipselink.logging.level.sql" value="FINE"/>`  
 `<property name="eclipselink.logging.parameters" value="true"/>`  
