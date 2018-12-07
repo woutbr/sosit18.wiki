@@ -23,5 +23,8 @@ will generate
 
 Note that it thus submits to the current page (the form action URL will show up in the browser address bar). It will afterwards forward to the target page, without any change in the URL in the browser address bar. You could add `?faces-redirect=true` parameter to the outcome value to trigger a redirect after POST (as per the [Post-Redirect-Get pattern](http://en.wikipedia.org/wiki/Post/Redirect/Get)) so that the target URL becomes bookmarkable.
 
-## Model Managed-Bean Distinctions between different kinds of JSF managed beans:
+## Bean scopes
+How to choose the right bean scope: 
+https://stackoverflow.com/a/7031941
+Model Managed-Bean Distinctions between different kinds of JSF managed beans: 
 https://stackoverflow.com/a/1030196
