@@ -25,6 +25,6 @@ Note that it thus submits to the current page (the form action URL will show up 
 
 ## Bean scopes
 How to choose the right bean scope: 
-https://stackoverflow.com/a/7031941
+https://stackoverflow.com/a/7031941  
 Model Managed-Bean Distinctions between different kinds of JSF managed beans: 
 https://stackoverflow.com/a/1030196
