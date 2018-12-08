@@ -29,6 +29,8 @@ In the toolbar you can add icons for common git actions like fetch, pull and pus
    * Show only editor
 * Alt+Shift+Enter
    * Fullscreen
+* Shift+Escape
+   * Toggle maximize window
 
 ## SQL queries logging to Output
 Change in persistence.xm the line `<properties/>` to  
