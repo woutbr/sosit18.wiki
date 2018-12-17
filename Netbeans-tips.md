@@ -30,7 +30,15 @@ In the toolbar you can add icons for common git actions like fetch, pull and pus
 * Alt+Shift+Enter
    * Fullscreen
 * Shift+Escape
-   * Toggle maximize window
+   * Toggle maximize window  
+* Ctrl+I
+   * Search commands in NetBeans
+* Ctrl+Shift+F
+   * Search in all files
+* Ctrl+4
+   * Open Output window
+* Ctrl+6
+   * Open Action window (to-dos)
 
 ## SQL queries logging to Output
 Change in persistence.xm the line `<properties/>` to  
