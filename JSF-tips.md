@@ -10,16 +10,19 @@ will generate
 Even though this ends up in a (bookmarkable) URL change in the browser address bar, this is not SEO-friendly. Searchbots won't follow the URL in the onclick. You'd better use a `<h:outputLink>` or `<h:link>` if SEO is important on the given URL. You could if necessary throw in some CSS on the generated HTML `<a>` element to make it to look like a button.
 ### <h:commandButton>
 The `<h:commandButton>` generates a HTML `<input type="submit">` button which submits by default the parent `<h:form>` using HTTP POST method and invokes the actions attached to `action`, `actionListener `and/or `<f:ajax listener>`, if any. The `<h:form>` is required.
-
-`<h:form id="form">`  
-    `<h:commandButton id="button" value="POST button" action="otherpage" />`  
-`</h:form>`  
+```
+<h:form id="form">
+    <h:commandButton id="button" value="POST button" action="otherpage" />
+</h:form>
+```  
 will generate  
-`<form id="form" name="form" method="post" action="/contextpath/currentpage.xhtml" enctype="application/x-www-form-urlencoded">`  
-`<input type="hidden" name="form" value="form" />`  
-`<input type="submit" name="form:button" value="POST button" />`  
-`<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="...." autocomplete="off" />`  
-`</form>`
+```
+<form id="form" name="form" method="post" action="/contextpath/currentpage.xhtml" enctype="application/x-www-form-urlencoded">
+<input type="hidden" name="form" value="form" />
+<input type="submit" name="form:button" value="POST button" />
+<input type="hidden" name="javax.faces.ViewState" id="javax.faces.ViewState" value="...." autocomplete="off" />
+</form>
+```  
 
 Note that it thus submits to the current page (the form action URL will show up in the browser address bar). It will afterwards forward to the target page, without any change in the URL in the browser address bar. You could add `?faces-redirect=true` parameter to the outcome value to trigger a redirect after POST (as per the [Post-Redirect-Get pattern](http://en.wikipedia.org/wiki/Post/Redirect/Get)) so that the target URL becomes bookmarkable.
 
