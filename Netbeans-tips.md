@@ -42,7 +42,8 @@ In the toolbar you can add icons for common git actions like fetch, pull and pus
 
 ## SQL queries logging to Output
 Change in persistence.xm the line `<properties/>` to  
-`<properties>`  
-`<property name="eclipselink.logging.level.sql" value="FINE"/>`  
-`<property name="eclipselink.logging.parameters" value="true"/>`  
-`</properties>`  
+```<properties>
+<property name="eclipselink.logging.level.sql" value="FINE"/>
+<property name="eclipselink.logging.parameters" value="true"/>
+</properties>
+```  
